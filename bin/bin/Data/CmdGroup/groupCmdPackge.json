@@ -1,0 +1,11 @@
+{
+    "gp_NeedleMoveToAbsorbPos": [
+        {
+            "CRC": "2989",
+            "DATA": "62 00 00 08 10 00 01 00 00 03 E8 00 C8 00 64 00 64 00 00 00 10 ",
+            "Description": "",
+            "FunctionID": "10",
+            "SlaveID": "10"
+        }
+    ]
+}

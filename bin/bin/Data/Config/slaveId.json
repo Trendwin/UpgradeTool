@@ -1,0 +1,50 @@
+{
+    "SP_Motor": [
+        {
+            "ID": 1,
+            "Index": 0,
+            "Name": "Motor_X"
+        },
+        {
+            "ID": 2,
+            "Index": 1,
+            "Name": "Motor_Z"
+        }
+    ],
+    "Syringe": [
+        {
+            "ID": 3,
+            "Index": 0,
+            "Name": "Syringe_1"
+        },
+        {
+            "ID": 4,
+            "Index": 1,
+            "Name": "Syringe_2"
+        },
+        {
+            "ID": 5,
+            "Index": 2,
+            "Name": "Syringe_3"
+        },
+        {
+            "ID": 6,
+            "Index": 3,
+            "Name": "Syringe_4"
+        }
+    ],
+    "Valve": [
+        {
+            "ID": 7,
+            "Index": 0,
+            "Name": "Valve_1"
+        }
+    ],
+    "AD": [
+        {
+            "ID": 8,
+            "Index": 0,
+            "Name": "IO_1"
+        }
+    ]
+}

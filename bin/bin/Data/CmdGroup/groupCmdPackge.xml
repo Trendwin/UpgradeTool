@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+<root>
+    <CmdPackage Name="gp_action_1" ObjType="eGroupSample" Description="开机保养">
+        <Command>
+            <CmdDes>
+            </CmdDes>
+            <CmdType>eCMD_MDRUN_STEP</CmdType>
+            <ObjType>eMD_01</ObjType>
+            <Param Bytes="1">01</Param>
+            <Param Bytes="1">02</Param>
+            <Param Bytes="1">03</Param>
+        </Command>
+        <Command>
+            <CmdDes>废液泵启动</CmdDes>
+            <CmdType>eCMD_MDRUN_STEP</CmdType>
+            <ObjType>eMD_02</ObjType>
+            <Param Bytes="1">04</Param>
+            <Param Bytes="1">05</Param>
+            <Param Bytes="1">06</Param>
+        </Command>
+    </CmdPackage>
+	    <CmdPackage Name="gp_action_2" ObjType="eGroupSample" Description="开机保养">
+        <Command>
+            <CmdDes>
+            </CmdDes>
+            <CmdType>eCMD_MDRUN_STEP</CmdType>
+            <ObjType>eMD_03</ObjType>
+            <Param Bytes="1">07</Param>
+            <Param Bytes="1">08</Param>
+            <Param Bytes="1">09</Param>
+        </Command>
+        <Command>
+            <CmdDes>废液泵启动</CmdDes>
+            <CmdType>eCMD_MDRUN_STEP</CmdType>
+            <ObjType>eMD_04</ObjType>
+            <Param Bytes="1">10</Param>
+            <Param Bytes="2">PRT_Bright</Param>
+        </Command>
+    </CmdPackage>
+</root>
